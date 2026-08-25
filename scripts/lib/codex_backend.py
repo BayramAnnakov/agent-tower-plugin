@@ -60,6 +60,7 @@ class CodexBackend(AgentBackend):
             "codex",
             "exec",
             "--sandbox", "workspace-write",
+            "-c", 'approval_policy="never"',
             "--json",
             "--skip-git-repo-check",
         ]
