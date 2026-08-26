@@ -59,7 +59,8 @@ class CodexBackend(AgentBackend):
         cmd = [
             "codex",
             "exec",
-            "--full-auto",
+            "--sandbox", "workspace-write",
+            "-c", 'approval_policy="never"',
             "--json",
             "--skip-git-repo-check",
         ]
